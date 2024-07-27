@@ -18,3 +18,11 @@
 * Diagramas feitos em plantUML: [Diagramas](https://github.com/4SOAT-G48/HackathonDocs);
 * Aplicação backend app dos módulos de Cadastros e Consultas: [App API](https://github.com/4SOAT-G48/HackathonApp)
 * Infra em terraform: [Infra](https://github.com/4SOAT-G48/HackathonInfra)
+
+## Escopo
+
+[Escopo](Escopo.md)
+
+## Desenho
+
+[Desenho](Desenho.md)
