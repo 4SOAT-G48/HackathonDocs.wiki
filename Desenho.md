@@ -15,6 +15,8 @@ O primeiro diagrama é o de contexto, que mostra o sistema como um todo e como e
 
 ![Contexto](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/4SOAT-G48/HackathonDocs/main/Diagramas/C4_Model/1.Contexto.puml)
 
+![Contexto](https://raw.githubusercontent.com/4SOAT-G48/HackathonDocs/main/Diagramas/C4_Model/1.Contexto.puml)
+
 ### Contêineres
 
 ![Container](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/4SOAT-G48/HackathonDocs/main/Diagramas/C4_Model/2.Container.puml)
